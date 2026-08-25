@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cay7b76eoksff"]
+
+[ext_resource type="Texture2D" uid="uid://bq35yp3h7wxnx" path="res://icon.svg" id="1_t0qxi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_n3lwb"]
+radius = 23.0
+
+[node name="Rock" type="RigidBody2D" unique_id=1034599262]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1278988169]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_t0qxi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1275841872]
+shape = SubResource("CircleShape2D_n3lwb")

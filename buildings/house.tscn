@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cnif082v37g5i"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_n3lwb"]
+size = Vector2(10, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n3lwb"]
+size = Vector2(10, 50)
+
+[node name="House" type="Node2D" unique_id=299133395]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=135630772]
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=1149955084]
+texture = SubResource("PlaceholderTexture2D_n3lwb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=1699498251]
+shape = SubResource("RectangleShape2D_n3lwb")
+
+[node name="RigidBody2D2" type="RigidBody2D" parent="." unique_id=946815932]
+position = Vector2(42, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D2" unique_id=1210458486]
+texture = SubResource("PlaceholderTexture2D_n3lwb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D2" unique_id=230946701]
+shape = SubResource("RectangleShape2D_n3lwb")
+
+[node name="RigidBody2D3" type="RigidBody2D" parent="." unique_id=1013074694]
+position = Vector2(22.000002, -32)
+rotation = 1.5672764
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D3" unique_id=841335187]
+texture = SubResource("PlaceholderTexture2D_n3lwb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D3" unique_id=1542150673]
+shape = SubResource("RectangleShape2D_n3lwb")

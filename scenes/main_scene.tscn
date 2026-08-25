@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://bbjmh78p4fql1"]
+
+[ext_resource type="PackedScene" uid="uid://dmnro1ku7llv1" path="res://volcano/volcano.tscn" id="1_w2twt"]
+[ext_resource type="PackedScene" uid="uid://cnif082v37g5i" path="res://buildings/house.tscn" id="2_pw63i"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_n3lwb"]
+size = Vector2(1200, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n3lwb"]
+size = Vector2(1204, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ykc4"]
+size = Vector2(20, 565)
+
+[node name="MainScene" type="Node2D" unique_id=1047201783]
+
+[node name="Volcano" parent="." unique_id=1173490129 instance=ExtResource("1_w2twt")]
+position = Vector2(561, 440)
+
+[node name="Ground" type="StaticBody2D" parent="." unique_id=591284323]
+position = Vector2(563, 544)
+
+[node name="Sprite2D" type="Sprite2D" parent="Ground" unique_id=691135958]
+texture = SubResource("PlaceholderTexture2D_n3lwb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=1302766457]
+shape = SubResource("RectangleShape2D_n3lwb")
+
+[node name="House" parent="." unique_id=299133395 instance=ExtResource("2_pw63i")]
+position = Vector2(306, 514)
+
+[node name="House2" parent="." unique_id=1574093560 instance=ExtResource("2_pw63i")]
+position = Vector2(75, 497)
+
+[node name="House3" parent="." unique_id=286054532 instance=ExtResource("2_pw63i")]
+position = Vector2(172, 510)
+
+[node name="House4" parent="." unique_id=840390063 instance=ExtResource("2_pw63i")]
+position = Vector2(414, 504)
+
+[node name="House5" parent="." unique_id=52312262 instance=ExtResource("2_pw63i")]
+position = Vector2(675, 500)
+
+[node name="House6" parent="." unique_id=1649737363 instance=ExtResource("2_pw63i")]
+position = Vector2(767, 497)
+
+[node name="House7" parent="." unique_id=887589223 instance=ExtResource("2_pw63i")]
+position = Vector2(860, 499)
+
+[node name="LeftWall" type="StaticBody2D" parent="." unique_id=1032212938]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftWall" unique_id=990385883]
+position = Vector2(0, 272.5)
+shape = SubResource("RectangleShape2D_7ykc4")
+
+[node name="RightWall" type="StaticBody2D" parent="." unique_id=618352381]
+position = Vector2(1155, 2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall" unique_id=160141191]
+position = Vector2(0, 272.5)
+shape = SubResource("RectangleShape2D_7ykc4")

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dmnro1ku7llv1"]
+
+[ext_resource type="Script" uid="uid://bxslhfy82j7t5" path="res://volcano/volcano.gd" id="1_gegxn"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_n3lwb"]
+size = Vector2(90, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n3lwb"]
+size = Vector2(90, 200)
+
+[node name="Volcano" type="StaticBody2D" unique_id=1173490129]
+script = ExtResource("1_gegxn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=127490137]
+texture = SubResource("PlaceholderTexture2D_n3lwb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1852481045]
+shape = SubResource("RectangleShape2D_n3lwb")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=854905601]
+position = Vector2(0, -101)
